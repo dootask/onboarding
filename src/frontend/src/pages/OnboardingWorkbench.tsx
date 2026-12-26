@@ -347,7 +347,7 @@ export function OnboardingWorkbench() {
       {/* 通透无底边顶栏（28x28 #84c56a 图标盒） */}
       <header className="ob-header">
         <div className="flex min-w-0 flex-1 items-center gap-3">
-          <div className="flex shrink-0 items-center gap-2">
+          <div className="flex min-w-0 items-center gap-2">
             <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#84c56a] text-white">
               <UserCheck className="h-4 w-4" />
             </div>
@@ -390,11 +390,10 @@ export function OnboardingWorkbench() {
               type="button"
               disabled={exporting}
               onClick={() => void handleExportExcel()}
-              className="inline-flex h-[var(--capsule-height,30px)] shrink-0 items-center justify-center gap-1.5 rounded-full bg-[var(--block)] px-3 text-xs font-medium whitespace-nowrap text-[var(--text)] transition ob-hover-block disabled:opacity-50 md:h-8"
+              className="hidden h-[var(--capsule-height,30px)] shrink-0 items-center justify-center gap-1.5 rounded-full bg-[var(--block)] px-3 text-xs font-medium whitespace-nowrap text-[var(--text)] transition ob-hover-block disabled:opacity-50 sm:inline-flex md:h-8"
             >
               <FileSpreadsheet className="h-3.5 w-3.5 text-[var(--primary-text)]" />
-              <span className="hidden sm:inline">{t('exportExcel')}</span>
-              <span className="sm:hidden">{t('exportExcelShort')}</span>
+              <span>{t('exportExcel')}</span>
             </button>
           )}
 
@@ -402,7 +401,7 @@ export function OnboardingWorkbench() {
             <button
               type="button"
               onClick={() => openTemplateModal(null)}
-              className="inline-flex h-[var(--capsule-height,30px)] shrink-0 items-center justify-center gap-1 rounded-full bg-primary px-3.5 text-[13px] font-medium whitespace-nowrap text-primary-foreground transition ob-hover-primary md:h-8"
+              className="inline-flex h-[var(--capsule-height,30px)] shrink-0 items-center justify-center gap-1 rounded-full bg-primary px-3 text-[13px] font-medium whitespace-nowrap text-primary-foreground transition ob-hover-primary sm:px-3.5 md:h-8"
             >
               <Plus className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">{t('newTemplate')}</span>
@@ -412,7 +411,7 @@ export function OnboardingWorkbench() {
             <button
               type="button"
               onClick={() => openNewProcessModal(null)}
-              className="inline-flex h-[var(--capsule-height,30px)] shrink-0 items-center justify-center gap-1 rounded-full bg-primary px-3.5 text-[13px] font-medium whitespace-nowrap text-primary-foreground transition ob-hover-primary md:h-8"
+              className="inline-flex h-[var(--capsule-height,30px)] shrink-0 items-center justify-center gap-1 rounded-full bg-primary px-3 text-[13px] font-medium whitespace-nowrap text-primary-foreground transition ob-hover-primary sm:px-3.5 md:h-8"
             >
               <Plus className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">{t('initiateProcess')}</span>
@@ -476,6 +475,9 @@ export function OnboardingWorkbench() {
               setKeyword('')
             }}
             onSelectProcess={(id, sub) => openProcessDrawer(id, sub)}
+            canExport={allProcesses.length > 0}
+            exporting={exporting}
+            onExportExcel={() => void handleExportExcel()}
           />
         )}
 

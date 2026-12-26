@@ -5,6 +5,7 @@ import {
   Briefcase,
   Calendar,
   Clock,
+  FileSpreadsheet,
   LogOut,
   RotateCcw,
   Search,
@@ -44,6 +45,9 @@ interface OverviewViewProps {
   onKeywordChange: (val: string) => void
   onResetFilters: () => void
   onSelectProcess: (id: string, tab?: 'checklist' | 'probation') => void
+  canExport?: boolean
+  exporting?: boolean
+  onExportExcel?: () => void
 }
 
 export function OverviewView({
@@ -63,6 +67,9 @@ export function OverviewView({
   onKeywordChange,
   onResetFilters,
   onSelectProcess,
+  canExport = false,
+  exporting = false,
+  onExportExcel,
 }: OverviewViewProps) {
   const { t } = useLocale()
 
@@ -249,6 +256,18 @@ export function OverviewView({
           >
             <RotateCcw className="h-3 w-3" />
             <span>{t('resetFilters')}</span>
+          </button>
+        )}
+
+        {canExport && onExportExcel && (
+          <button
+            type="button"
+            disabled={exporting}
+            onClick={onExportExcel}
+            className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full bg-[var(--block)] px-3 text-xs font-medium whitespace-nowrap text-[var(--text)] transition ob-hover-block disabled:opacity-50 sm:hidden"
+          >
+            <FileSpreadsheet className="h-3.5 w-3.5 text-[var(--primary-text)]" />
+            <span>{t('exportExcel')}</span>
           </button>
         )}
       </div>

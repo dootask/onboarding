@@ -15,7 +15,7 @@ const messages = {
     tabMyOnboarding: '我的入职',
     tabProbation: '转正评估',
     tabTemplates: '模板库',
-    initiateProcess: '发起入/离职',
+    initiateProcess: '发起流程',
     initiateShort: '发起',
     newTemplate: '新建模板',
     newTemplateShort: '新建',
