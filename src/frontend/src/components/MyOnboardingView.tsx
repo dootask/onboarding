@@ -222,7 +222,7 @@ export function MyOnboardingView({
           onClick={() => {
             if (proc.mentorId > 0) void openUserCardSafe(proc.mentorId)
           }}
-          className="flex items-center gap-3.5 rounded-2xl bg-[var(--block)] p-4 text-left transition ob-hover-block disabled:cursor-default"
+          className="flex items-center gap-3.5 rounded-2xl bg-[var(--block)] p-4 text-left transition ob-card-hover disabled:cursor-default"
         >
           <UserAvatar
             userid={proc.mentorId}
@@ -246,7 +246,7 @@ export function MyOnboardingView({
           onClick={() => {
             if (proc.managerId > 0) void openUserCardSafe(proc.managerId)
           }}
-          className="flex items-center gap-3.5 rounded-2xl bg-[var(--block)] p-4 text-left transition ob-hover-block disabled:cursor-default"
+          className="flex items-center gap-3.5 rounded-2xl bg-[var(--block)] p-4 text-left transition ob-card-hover disabled:cursor-default"
         >
           <UserAvatar
             userid={proc.managerId}

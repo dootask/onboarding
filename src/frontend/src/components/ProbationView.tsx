@@ -87,7 +87,7 @@ export function ProbationView({
                     onOpenProbation(proc.id)
                   }
                 }}
-                className={`flex cursor-pointer flex-col justify-between gap-3 rounded-2xl bg-[var(--block)] p-4 transition ob-hover-block md:flex-row md:items-center ${
+                className={`flex cursor-pointer flex-col justify-between gap-3 rounded-2xl bg-[var(--block)] p-4 transition ob-card-hover md:flex-row md:items-center ${
                   dueSoon ? 'ring-1 ring-[var(--warning)]' : ''
                 }`}
               >

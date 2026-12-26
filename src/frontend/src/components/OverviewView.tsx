@@ -90,7 +90,7 @@ export function OverviewView({
             onResetFilters()
             onTypeFilterChange('onboarding')
           }}
-          className={`group flex flex-col justify-between rounded-2xl bg-[var(--block)] p-3.5 text-left transition ob-hover-block ${
+          className={`group flex flex-col justify-between rounded-2xl bg-[var(--block)] p-3.5 text-left transition ob-card-hover ${
             typeFilter === 'onboarding' && !probationSoonOnly
               ? 'ring-2 ring-[var(--brand)]'
               : ''
@@ -118,7 +118,7 @@ export function OverviewView({
             onTypeFilterChange('onboarding')
             onProbationSoonChange(true)
           }}
-          className={`group flex flex-col justify-between rounded-2xl bg-[var(--block)] p-3.5 text-left transition ob-hover-block ${
+          className={`group flex flex-col justify-between rounded-2xl bg-[var(--block)] p-3.5 text-left transition ob-card-hover ${
             probationSoonOnly ? 'ring-2 ring-[var(--warning)]' : ''
           }`}
         >
@@ -143,7 +143,7 @@ export function OverviewView({
             onResetFilters()
             onTypeFilterChange('offboarding')
           }}
-          className={`group flex flex-col justify-between rounded-2xl bg-[var(--block)] p-3.5 text-left transition ob-hover-block ${
+          className={`group flex flex-col justify-between rounded-2xl bg-[var(--block)] p-3.5 text-left transition ob-card-hover ${
             typeFilter === 'offboarding' ? 'ring-2 ring-[var(--danger)]' : ''
           }`}
         >
@@ -310,7 +310,7 @@ export function OverviewView({
                     onSelectProcess(proc.id, 'checklist')
                   }
                 }}
-                className="group flex cursor-pointer flex-col justify-between rounded-2xl bg-[var(--block)] p-4 text-left transition ob-hover-block"
+                className="group flex cursor-pointer flex-col justify-between rounded-2xl bg-[var(--block)] p-4 text-left transition ob-card-hover"
               >
                 <div>
                   {/* 顶部员工信息 + 状态徽章 */}

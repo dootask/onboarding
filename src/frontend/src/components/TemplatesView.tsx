@@ -69,7 +69,7 @@ export function TemplatesView({
           return (
             <div
               key={tpl.id}
-              className="flex flex-col justify-between rounded-2xl bg-[var(--block)] p-4"
+              className="flex flex-col justify-between rounded-2xl bg-[var(--block)] p-4 transition ob-card-hover"
             >
               <div>
                 <div className="flex items-start justify-between gap-2">
