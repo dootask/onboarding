@@ -2,8 +2,8 @@ name:
   en: Onboarding & Offboarding
   zh: 入离职与转正中心
 description:
-  en: End-to-end employee onboarding, probation evaluation, and secure offboarding handover center for DooTask with role-based timeline templates, one-click task dispatch, new-hire pass view, mandatory asset/credential revocation gate, and dual-sheet Excel reports.
-  zh: 面向 DooTask 的员工入离职与转正流程中心，提供岗位时间轴清单模板库、跨部门任务一键派发与催办、新员工专属通关页、试用期 30/60/90 天转正评估闭环、离职资产与密钥回收强制签收门禁及双工作表 Excel 台账导出。
+  en: Employee onboarding, probation, and offboarding workflows with cross-team checklists and deadline alerts.
+  zh: 员工入离职与转正中心，支持跨部门清单协作、试用期预警及离职交接闭环。
 author: kuaifan
 website: https://www.dootask.com/
 github: https://github.com/dootask/onboarding

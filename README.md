@@ -1,16 +1,38 @@
-# Onboarding & Offboarding Center (DooTask Plugin)
+# Employee Onboarding & Offboarding
 
-End-to-end employee onboarding, probation evaluation, and secure offboarding handover center built for DooTask v2.
+Coordinate HR, IT, Admin, and hiring managers in one shared lifecycle hub for smooth onboarding, timely probation reviews, and clean offboarding.
 
-## Core Capabilities
+<!-- github-only-start -->
+![Employee Onboarding & Offboarding Preview](docs/preview.png)
+<!-- github-only-end -->
 
-1. **Role & Timeline Template Library**: Configure onboarding templates (e.g. Engineering Onboarding, General Functions Onboarding) and offboarding handover templates with stages (`Pre-Day 3` to `Day 90` / `Work Handover`, `Asset Recovery`, `Account & Secret Revoke`, `Payroll Settlement`), owner roles (`HR`, `IT`, `Manager`, `Mentor`, `Employee`), mandatory flags, resource links (Wiki / Academy), and relative due-date offsets.
-2. **Process Instantiation, DooTask Task Dispatch & New-Hire Pass**: Instantiate full timeline checklists with exact calculated due dates, one-click dispatch checklist items as real DooTask tasks (with safe HTML `<p>` descriptions), send DooTask nudges, and provide a dedicated **My Onboarding Pass** view with progress bar, mentor/manager cards, and direct resource links.
-3. **Probation Regularization Loop**: Automatic 90-day probation end date (adjustable), 14-day due-soon highlights & scheduled manager/HR reminders, and structured 3-part review (Employee Self-Evaluation + Mentor Feedback + Manager 3-dimension Scorecard & Decision: Regular / Early / Extended / Terminated).
-4. **Secure Offboarding & Mandatory Sign-Off Gate**: Automatically queries uncompleted DooTask tasks for the departing employee, organizes 4 mandatory recovery zones (including Vault secret rotation reminder), and enforces an HTTP 409 (`MANDATORY_ITEMS_PENDING`) backend completion gate until all mandatory items are signed off.
-5. **Overview Dashboard, Dual-Sheet Excel Export & Live Badges**: Track active onboarding, probation due soon, active offboarding, overdue checklists, and department on-time completion rates; export dual-sheet `.xlsx` reports via 60s single-use short links; sync real-time menu badges.
+## Key Features
 
-## Architecture
+- **Ready-Made Lifecycle Templates**: Launch structured checklists covering laptops, accounts, badges, and handovers.
+- **Cross-Team Task Coordination**: Assign checklist items across HR, IT, Admin, and buddies with DooTask task sync.
+- **Probation Countdown & Alerts**: Monitor all probation end dates and alert HR and managers before deadlines.
+- **Controlled Offboarding Handover**: Verify equipment returns, access revocation, and work handovers before exit.
+- **Lifecycle Ledger & Export**: Track monthly onboarding, probation, and exit progress with Excel export.
 
-- **Backend**: 100% MoonBit 1.0 Native single binary + SQLite WAL (`${DATA_DIR}/onboarding.db`) + `@plugin_kit` precompressed `.br`/`.gz` static SPA server.
-- **Frontend**: React 19 + Vite 7 + Tailwind v4 + Radix UI SPA (full zh/en bilingual UI).
+## Ideal For
+
+- HR Teams: standardize onboarding checklists, probation milestones, and exit procedures
+- IT & Admin: receive advance setup tasks for new hires and timely access revocation on exit
+- Managers & Buddies: follow clear first-week plans and probation review dates
+
+## Quick Start
+
+1. Customize your company's onboarding, probation, and offboarding templates.
+2. Click Start Process and enter employee details, department, buddy, and target dates.
+3. Each department checks off assigned items while HR tracks overall completion live.
+
+<!-- github-only-start -->
+---
+
+## About DooTask
+
+This plugin is built for **[DooTask](https://github.com/kuaifan/dootask)**, an open-source project collaboration and team messaging platform. Install it with one click from the DooTask App Store.
+
+- Main Repository: [https://github.com/kuaifan/dootask](https://github.com/kuaifan/dootask)
+- Website: [https://www.dootask.com](https://www.dootask.com)
+<!-- github-only-end -->
