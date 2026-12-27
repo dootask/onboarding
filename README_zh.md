@@ -3,7 +3,10 @@
 将 HR、IT、行政与用人部门串联在同一张协作清单里，新员工入职准备井井有条、转正评估不漏期、离职交接安全闭环。
 
 <!-- github-only-start -->
-![员工入离职与转正流程中心界面预览](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="员工入离职与转正流程中心界面预览" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## 核心功能

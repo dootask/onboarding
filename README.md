@@ -3,7 +3,10 @@
 Coordinate HR, IT, Admin, and hiring managers in one shared lifecycle hub for smooth onboarding, timely probation reviews, and clean offboarding.
 
 <!-- github-only-start -->
-![Employee Onboarding & Offboarding Preview](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="Employee Onboarding & Offboarding Preview" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## Key Features
