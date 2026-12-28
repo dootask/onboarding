@@ -498,7 +498,7 @@ fn Store::seed_if_empty(self : Store) -> Unit raise @plugin_kit.ApiFail {
       id: "ti_rd_2",
       template_id: "tpl_rd_onboarding",
       stage: "pre_3d",
-      title: "开通企业邮箱、GitLab 与 DooTask 账号",
+      title: "开通企业邮箱、GitLab 与工作区账号",
       description: "按研发部门权限模板开通 SSO、代码库及项目空间",
       owner_role: "it",
       mandatory: true,
@@ -621,7 +621,7 @@ fn Store::seed_if_empty(self : Store) -> Unit raise @plugin_kit.ApiFail {
       template_id: "tpl_general_onboarding",
       stage: "pre_3d",
       title: "准备办公电脑、工牌与工位物资",
-      description: "完成办公设备调试、企业邮箱及 DooTask 通讯录开通",
+      description: "完成办公设备调试、企业邮箱及组织通讯录开通",
       owner_role: "it",
       mandatory: true,
       due_offset_days: -2,
@@ -729,7 +729,7 @@ fn Store::seed_if_empty(self : Store) -> Unit raise @plugin_kit.ApiFail {
       id: "ti_off_1",
       template_id: "tpl_standard_offboarding",
       stage: "work_handover",
-      title: "完成未完结 DooTask 任务与核心项目文档交接",
+      title: "完成未完结工作区任务与核心项目文档交接",
       description: "梳理在手任务清单、知识库文档及客户/业务联系人，由接任人与主管共同签收确认",
       owner_role: "manager",
       mandatory: true,
@@ -982,7 +982,7 @@ fn Store::seed_if_empty(self : Store) -> Unit raise @plugin_kit.ApiFail {
     0,
     "苏晴",
     "发起员工离职交接与安全回收流程",
-    "最后工作日 \{p3_leave}；检测到 DooTask 存在 4 项未完成任务需核对移交",
+    "最后工作日 \{p3_leave}；检测到工作区存在 4 项未完成任务需核对移交",
     now,
   )
   self.add_timeline_event(
@@ -2448,7 +2448,7 @@ pub async fn Store::create_process(
     "发起了新员工入职流程"
   }
   let detail_text = if process_type == "offboarding" {
-    "最后工作日 \{start_date}；模板：\{template_name}；检测到 DooTask 未完结任务 \{dootask_pending_tasks} 项"
+    "最后工作日 \{start_date}；模板：\{template_name}；检测到工作区未完结任务 \{dootask_pending_tasks} 项"
   } else {
     "入职日期 \{start_date}；试用期截止 \{probation_end_date}；模板：\{template_name}"
   }

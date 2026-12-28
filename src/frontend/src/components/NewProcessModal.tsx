@@ -158,7 +158,7 @@ export function NewProcessModal({
       max: 1,
     })
     if (picked === null) {
-      void showToast('info', '请在 DooTask 客户端内使用原生选人组件')
+      void showToast('info', '请在工作台应用内使用原生选人组件')
       return
     }
     const u = picked[0] ?? null
@@ -171,7 +171,7 @@ export function NewProcessModal({
   async function pickGroup() {
     const g = await pickDooTaskGroup(notifyGroup?.dialogId)
     if (!g) {
-      void showToast('info', '未选择通知群或当前不在 DooTask 宿主内')
+      void showToast('info', '未选择通知群或当前不在工作台宿主内')
       return
     }
     setNotifyGroup(g)

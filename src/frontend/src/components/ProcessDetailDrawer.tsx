@@ -265,7 +265,7 @@ export function ProcessDetailDrawer({
     } else {
       void showToast(
         'info',
-        '请在 DooTask 宿主环境或先绑定目标项目后一键派发任务',
+        '请在工作台宿主环境或先绑定目标项目后一键派发任务',
       )
     }
   }

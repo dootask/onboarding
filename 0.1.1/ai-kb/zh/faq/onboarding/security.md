@@ -10,4 +10,4 @@
 仅允许上传 JPG / PNG / WebP / PDF（≤ 10MB），服务端通过扩展名白名单、文件头魔数与脚本嗅探自动拦截 `.svg`/`.html` 及伪装脚本文件；所有附件预览、下载及双工作表 `.xlsx` 报表导出均签发 **60 秒一次性安全短链**，二次访问自动失效。
 
 ### 4. 如何配置 HR 管理员与默认 IT 负责人？
-在 DooTask 应用设置中配置 `ONBOARDING_ADMIN_USER_IDS`（留空默认 DooTask 系统管理员）与 `ONBOARDING_IT_USER_IDS`，重启插件后生效。
+在应用设置中配置 `ONBOARDING_ADMIN_USER_IDS`（留空默认系统管理员）与 `ONBOARDING_IT_USER_IDS`，重启插件后生效。

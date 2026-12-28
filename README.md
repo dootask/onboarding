@@ -11,10 +11,10 @@ A new hire shows up without a laptop, a probation date slips by unnoticed, or an
 
 ## Key Features
 
-- **Role-Based Timeline Templates**: Build reusable checklists for engineering, general roles, and exits with owners (HR, IT, Manager, Buddy, Employee) and relative due dates. Starting a process generates the full timeline automatically, and any item can become a DooTask task or send a nudge in one click.
+- **Role-Based Timeline Templates**: Build reusable checklists for engineering, general roles, and exits with owners (HR, IT, Manager, Buddy, Employee) and relative due dates. Starting a process generates the full timeline automatically, and any item can become a workspace task or send a nudge in one click.
 - **Dedicated New-Hire Pass**: New teammates open **My Pass** to see their personal progress bar, clickable contact cards for their manager and buddy, upcoming tasks, and direct links to handbooks or training docs.
 - **14-Day Probation Alerts & Structured Reviews**: Probation end dates auto-calculate from the start date (90 days by default, editable) and highlight 14 days before deadline. Capture employee self-reviews, buddy feedback, and manager ratings across performance, teamwork, and culture before recording the final decision (confirmed, early confirmation, extended, or not retained).
-- **Mandatory Sign-Off Gate on Exits**: Starting an offboarding flags how many unfinished DooTask tasks the departing employee still holds. Verify four areas—work handover, hardware return, account and shared-secret revocation, and payroll settlement—with uploaded sign-off scans. The process cannot be finalized while any mandatory sign-off remains open, and employees cannot check off items owned by IT or HR.
+- **Mandatory Sign-Off Gate on Exits**: Starting an offboarding flags how many unfinished workspace tasks the departing employee still holds. Verify four areas—work handover, hardware return, account and shared-secret revocation, and payroll settlement—with uploaded sign-off scans. The process cannot be finalized while any mandatory sign-off remains open, and employees cannot check off items owned by IT or HR.
 - **Department On-Time Tracking & Exports**: Watch active onboardings, upcoming probations, overdue items, and on-time completion rates by department on the Overview board, and download dual-sheet Excel records anytime.
 
 ## Ideal For
@@ -25,7 +25,7 @@ A new hire shows up without a laptop, a probation date slips by unnoticed, or an
 
 ## Quick Start
 
-1. Open **Onboarding & Offboarding** from the DooTask App Center and visit **Templates** to tailor checklists by role and flag mandatory sign-off items.
+1. Open **Onboarding & Offboarding** from your workspace App Center and visit **Templates** to tailor checklists by role and flag mandatory sign-off items.
 2. Click **Start Onboarding / Offboarding**, pick the employee, template, target dates, and HR/IT/manager/buddy owners, then generate the timeline checklist.
 3. Each team checks off assigned items and uploads sign-off receipts; handle reviews due within 14 days in **Probation** and track overdue items or export Excel reports from **Overview**.
 

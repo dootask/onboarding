@@ -643,7 +643,7 @@ pub async fn AppState::handle_request(
       ]
       if proc.process_type == "offboarding" && proc.dootask_pending_tasks > 0 {
         lines.push(
-          "- **任务交接提醒**：检测到 DooTask 有 \{proc.dootask_pending_tasks} 项未完结任务待移交",
+          "- **任务交接提醒**：检测到工作区有 \{proc.dootask_pending_tasks} 项未完结任务待移交",
         )
       }
       if proc.process_type == "onboarding" && proc.probation_end_date != "" {
@@ -874,7 +874,7 @@ pub async fn AppState::handle_request(
         "reminded",
         user.userid,
         user.nickname,
-        "发送了 DooTask 清单催办提醒（\{pending_items.length()} 项待办）",
+        "发送了清单催办提醒（\{pending_items.length()} 项待办）",
         custom_msg,
         @plugin_kit.now_iso(),
       )
@@ -1007,7 +1007,7 @@ pub async fn AppState::handle_request(
       if project_id <= 0 {
         raise @plugin_kit.BadRequest(
           "MISSING_PROJECT_ID",
-          "请先选择要派发的目标 DooTask 项目",
+          "请先选择要派发的目标项目",
         )
       }
       let created = self.dispatch_item_as_task(
@@ -1024,7 +1024,7 @@ pub async fn AppState::handle_request(
         "task_dispatched",
         user.userid,
         user.nickname,
-        "已将清单项「\{existing.title}」派发为 DooTask 任务 #\{created.id}",
+        "已将清单项「\{existing.title}」派发为协作任务 #\{created.id}",
         "项目 ID：\{created.project_id}",
         @plugin_kit.now_iso(),
       )

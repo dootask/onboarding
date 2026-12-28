@@ -619,7 +619,7 @@ pub async fn AppState::dispatch_item_as_task(
   if token == "" {
     raise @plugin_kit.BadRequest(
       "MISSING_TOKEN",
-      "当前环境无有效 DooTask 令牌，无法调用服务端派发任务",
+      "当前环境无有效身份令牌，无法调用服务端派发任务",
     )
   }
   let client = @server.DooTaskClient::new(
@@ -639,7 +639,7 @@ pub async fn AppState::dispatch_item_as_task(
     e =>
       raise @plugin_kit.BadRequest(
         "TASK_DISPATCH_FAILED",
-        "派发 DooTask 任务失败：\{@debug.to_string(e)}",
+        "派发协作任务失败：\{@debug.to_string(e)}",
       )
   }
 }
